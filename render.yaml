@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: axilattice-frontend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: REACT_APP_API_URL
+        value: https://insight-generation-vmvw.onrender.com
